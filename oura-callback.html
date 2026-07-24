@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Connecting Oura — iVitalis</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500..650&family=Archivo:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap" style="text-align:center; padding-top:110px;">
+  <a class="logo" href="index.html">i<span>Vitalis</span></a>
+  <h1 style="font-size:34px; margin-top:34px;">Sending you back<br><span class="lt">to iVitalis…</span></h1>
+  <p id="hint">Finishing the Oura connection.</p>
+  <p><a id="open" href="#">Open iVitalis</a></p>
+</div>
+<script>
+  // Oura redirects here with ?code=…&state=… — bounce it into the app,
+  // which is listening on the ivitalis:// scheme.
+  (function () {
+    var target = "ivitalis://oura-callback" + window.location.search;
+    document.getElementById("open").setAttribute("href", target);
+    if (window.location.search.length > 1) {
+      window.location.replace(target);
+    } else {
+      document.getElementById("hint").textContent =
+        "Nothing to connect — open this page from the Oura sign-in flow inside iVitalis.";
+    }
+  })();
+</script>
+</body>
+</html>
