@@ -20,44 +20,73 @@
   </header>
 
   <h1>Privacy Policy</h1>
-  <p class="updated">Effective July 24, 2026</p>
+  <p class="updated">Effective August 10, 2026 · replaces the version of July 24, 2026</p>
 
-  <div class="callout"><strong>The short version:</strong> your data stays on your device. iVitalis has no analytics, no ads, no trackers, and never sells or shares your data. Progress photos never leave your phone under any circumstances.</div>
+  <div class="callout"><strong>The short version:</strong> iVitalis has no analytics, no ads and no trackers, and we never sell your data. What you log is backed up to your own account so you can restore it on a new phone. The only person who ever sees your data is a coach you personally connect to — and you choose, category by category, what they see. Progress photos never leave your phone under any circumstances.</div>
 
-  <h2>What iVitalis stores</h2>
-  <p>iVitalis stores the data you create in the app — workouts, sets and weights, protein and hydration logs, supplements, meditation minutes, body weight, and progress photos — <strong>locally on your device</strong>.</p>
+  <h2>Your account</h2>
+  <p>iVitalis needs an account, because your history is backed up and because coaching assumes a real identity. Sign-in is <strong>passwordless</strong> — Sign in with Apple, or a 6-digit code sent to your email address. There is no password field anywhere in the app. We store the email address (or the identifier Apple gives us, which may be a private relay address) and nothing else about who you are.</p>
+  <p>Logging never waits on the network. Once you are signed in, the app works fully offline and syncs when it can.</p>
+
+  <h2>What is backed up to your account</h2>
+  <p>The records you create in iVitalis are stored in your own account on our backend (hosted on <strong>Supabase</strong>) so that you can restore them on a new device: workouts, sets and weights, programs, food and protein logs, hydration, supplements, body weight, sleep and movement figures, mood and gratitude notes, meditation and Mind sessions, cardio, holiday periods, and the daily recovery summary the app calculates. Every row is protected by row-level security — only your authenticated account can read your rows.</p>
+
+  <h2>What never leaves your device</h2>
+  <ul>
+    <li><strong>Progress photos.</strong> They are saved in the app's private container, excluded from network transfer, and are never uploaded — not to our servers, not to a coach, not to anyone. There is no setting that changes this. An optional, off-by-default setting lets you include them in your own encrypted iCloud device backup.</li>
+    <li><strong>Raw Apple Health data.</strong> What Health gives the app is used on the device. Only the values you keep in iVitalis — a step count for the day, a sleep score, a weigh-in — become iVitalis records and sync.</li>
+    <li><strong>Muse headband signals.</strong> If you use a Muse EEG headband, the raw brainwave stream is processed on your phone during the session and discarded. Only the session result is kept.</li>
+  </ul>
 
   <h2>Apple Health</h2>
-  <p>With your permission, iVitalis <strong>reads</strong> steps, sleep, body weight, workouts, and mindful minutes from Apple Health to fill your day automatically, and <strong>writes</strong> your manual weigh-ins back to Apple Health. Health data is used on your device only. It is never transmitted to our servers, never used for advertising, and never shared with third parties.</p>
+  <p>With your permission, iVitalis <strong>reads</strong> steps, sleep, body weight, workouts, heart rate and mindful minutes to fill your day automatically, and <strong>writes</strong> your manual weigh-ins back to Apple Health. Health data is never used for advertising and is never sold or shared with third parties. The app is fully usable if you decline Health access.</p>
 
   <h2>Oura</h2>
-  <p>If you connect an Oura Ring, iVitalis uses Oura's official API to fetch your nightly sleep and readiness scores. Your Oura authorization token is stored only in your device's Keychain. Scores are displayed in the app and stored with your local data; they are not sent anywhere else. You can disconnect Oura at any time in the app, and revoke access at cloud.ouraring.com.</p>
+  <p>If you connect an Oura Ring, iVitalis uses Oura's official API to fetch your nightly sleep and readiness scores. The authorisation exchange runs through our server so that the app never carries Oura's client secret; your Oura access and refresh tokens are then stored only in your device's Keychain. The scores themselves are kept with your iVitalis data. You can disconnect Oura in the app at any time, and revoke access at cloud.ouraring.com.</p>
 
-  <h2>Progress photos</h2>
-  <p>Photos you take in iVitalis are saved in the app's private container on your device and are excluded from network transfer. They are <strong>never uploaded</strong> — not to our servers, not to anyone. An optional, off-by-default setting lets you include them in your own encrypted iCloud device backup.</p>
-
-  <h2>Optional account &amp; backup</h2>
-  <p>iVitalis works fully without an account. If account backup is available and you choose to create an account (Sign in with Apple, Google, or an emailed code — never a password), your workouts, habits, food and weight history are backed up to our database (hosted on Supabase) solely so you can restore them on a new device. Progress photos are never included. Deleting your account deletes this backup.</p>
+  <h2>Coaching — what a coach can see</h2>
+  <p>Nothing is shared with anyone until <strong>you</strong> enter a coach's connection code and accept the link. From then on, seven switches decide what that coach can read, and each one is yours to change or switch off at any moment. The switches are enforced on the server, not just in the app — turning one off makes that data unreadable to your coach immediately, not merely hidden.</p>
+  <ul>
+    <li><strong>Training</strong> — your workout sessions, the sets and weights in them, your program, and your training and movement targets.</li>
+    <li><strong>Food</strong> — your protein logs and your protein, calorie, hydration and supplement targets.</li>
+    <li><strong>Recovery</strong> — your daily readiness summary, including a sleep score from Oura or Apple Health where you have one, and your sleep target.</li>
+    <li><strong>Weight</strong> — your weigh-ins and body-fat entries.</li>
+    <li><strong>Mood</strong> — your daily mood check-ins.</li>
+    <li><strong>Mind</strong> — your Mind sessions and cognitive check results.</li>
+    <li><strong>Measurements</strong> — off by default, and reserved: body measurements are not built yet, so this switch currently releases nothing. It will not start sharing anything without you turning it on.</li>
+  </ul>
+  <p>For each category your coach also sees the day-by-day record for the targets in it, which is how they see whether a week actually happened. <strong>Anything outside those seven categories is not served at all</strong> — including any custom trackable you create, your private why-notes, and your progress photos.</p>
+  <p>A coach can change your targets, add an item to track, or send you a program. Every change lands with a <strong>reason they are required to write</strong>, and you see the change and the reason on your Home screen. You stay free to adjust or switch off anything a coach sets. Disconnecting ends their access to everything.</p>
+  <p>If <em>you</em> are the coach, the same applies in reverse: you only ever see what each athlete has consented to share.</p>
 
   <h2>What we don't do</h2>
   <ul>
-    <li>No analytics or tracking SDKs.</li>
+    <li>No analytics or tracking SDKs. No crash-reporting SDKs beyond Apple's own.</li>
     <li>No advertising, ever.</li>
-    <li>No selling, renting, or sharing of your data with third parties.</li>
-    <li>No reading of your contacts, location, or anything the app doesn't need.</li>
+    <li>No selling or renting of your data, and no sharing with third parties beyond the service providers listed below.</li>
+    <li>No reading of your contacts or location.</li>
   </ul>
 
-  <h2>Data deletion</h2>
-  <p>Deleting the app deletes all local data. If you created an account, you can delete it (and its cloud backup) from the You tab, or by emailing us.</p>
+  <h2>Service providers</h2>
+  <ul>
+    <li><strong>Supabase</strong> — hosts your account and your backed-up records.</li>
+    <li><strong>Resend</strong> — delivers your sign-in code emails. It sees the email address the code is sent to, and nothing else.</li>
+  </ul>
+  <p>Neither is permitted to use your data for their own purposes.</p>
+
+  <h2>Getting your data out, and deleting it</h2>
+  <p>You can <strong>export</strong> everything you have logged from the You tab, as a file you keep.</p>
+  <p>You can <strong>delete your account</strong> from the You tab. That permanently removes your synced records from our servers, ends any coach's access, and deletes the progress photos on that device. Deleting the app removes local data from that phone. Because photos have no cloud copy by design, they are the one thing that cannot be recovered afterwards — the app says so before you confirm.</p>
+  <p>Signing out does not delete anything. It files your data away so the next person to sign in on that phone sees none of it, and restores it when you sign back in.</p>
 
   <h2>Children</h2>
   <p>iVitalis is not directed at children under 13 and we do not knowingly collect data from them.</p>
 
   <h2>Changes</h2>
-  <p>If this policy changes, the new version will be posted here with a new effective date.</p>
+  <p>If this policy changes, the new version will be posted here with a new effective date, and the date it replaces will be named.</p>
 
   <h2>Contact</h2>
-  <p>Questions about privacy: <a href="mailto:hello@chairituals.co">hello@chairituals.co</a></p>
+  <p>Questions about privacy: <a href="mailto:hello@ivitalis.ai">hello@ivitalis.ai</a></p>
 
   <footer class="site">
     <p>© 2026 iVitalis · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></p>
