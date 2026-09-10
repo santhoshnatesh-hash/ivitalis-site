@@ -6,7 +6,7 @@
 <title>Privacy Policy — iVitalis</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500..650&family=Archivo:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -20,7 +20,7 @@
   </header>
 
   <h1>Privacy Policy</h1>
-  <p class="updated">Effective August 10, 2026 · replaces the version of July 24, 2026</p>
+  <p class="updated">Effective September 9, 2026 · replaces the versions of August 12, August 10 and July 24, 2026</p>
 
   <div class="callout"><strong>The short version:</strong> iVitalis has no analytics, no ads and no trackers, and we never sell your data. What you log is backed up to your own account so you can restore it on a new phone. The only person who ever sees your data is a coach you personally connect to — and you choose, category by category, what they see. Progress photos never leave your phone under any circumstances.</div>
 
@@ -30,6 +30,11 @@
 
   <h2>What is backed up to your account</h2>
   <p>The records you create in iVitalis are stored in your own account on our backend (hosted on <strong>Supabase</strong>) so that you can restore them on a new device: workouts, sets and weights, programs, food and protein logs, hydration, supplements, body weight, sleep and movement figures, mood and gratitude notes, meditation and Mind sessions, cardio, holiday periods, and the daily recovery summary the app calculates. Every row is protected by row-level security — only your authenticated account can read your rows.</p>
+
+  <h2>What we cannot read</h2>
+  <p>The things you <strong>write</strong> — your mood notes, your why-notes and your gratitude entries — are <strong>end-to-end encrypted</strong>. They are sealed on your phone before they are backed up, with a key that is generated on your device and stored in your Keychain. That key travels to your other devices through iCloud Keychain, encrypted end-to-end by Apple, and it is never sent to us. What sits in our database is unreadable text that nobody with access to it — including us — can open.</p>
+  <p>What is <em>not</em> encrypted is the structure around them: that a note exists, the day it belongs to, and a mood rating of 3 out of 5. That is what your weekly score is calculated from, and it is what a coach you have connected to can see. The words underneath are yours alone.</p>
+  <p>Two honest limits. If you lose every device and have iCloud Keychain switched off, those notes cannot be recovered by us or by anyone — there is no copy of the key. And encryption protects your writing from a breach, a backup, a legal demand and our own curiosity; it cannot protect you from a future version of this app, because we write the app. That is true of every end-to-end encrypted product, and we would rather say it than imply otherwise.</p>
 
   <h2>What never leaves your device</h2>
   <ul>
@@ -51,7 +56,7 @@
     <li><strong>Food</strong> — your protein logs and your protein, calorie, hydration and supplement targets.</li>
     <li><strong>Recovery</strong> — your daily readiness summary, including a sleep score from Oura or Apple Health where you have one, and your sleep target.</li>
     <li><strong>Weight</strong> — your weigh-ins and body-fat entries.</li>
-    <li><strong>Mood</strong> — your daily mood check-ins.</li>
+    <li><strong>Mood</strong> — your daily mood rating and its history. <strong>Not</strong> the notes you write: those are encrypted and a coach cannot read them.</li>
     <li><strong>Mind</strong> — your Mind sessions and cognitive check results.</li>
     <li><strong>Measurements</strong> — off by default, and reserved: body measurements are not built yet, so this switch currently releases nothing. It will not start sharing anything without you turning it on.</li>
   </ul>
@@ -71,8 +76,9 @@
   <ul>
     <li><strong>Supabase</strong> — hosts your account and your backed-up records.</li>
     <li><strong>Resend</strong> — delivers your sign-in code emails. It sees the email address the code is sent to, and nothing else.</li>
+    <li><strong>Apple</strong> — takes payment for the iVitalis Pro subscription through your Apple ID. We never see your card or billing details; Apple tells the app only whether your subscription is active and when it renews, and that fact is kept on your phone.</li>
   </ul>
-  <p>Neither is permitted to use your data for their own purposes.</p>
+  <p>None of them is permitted to use your data for their own purposes.</p>
 
   <h2>Getting your data out, and deleting it</h2>
   <p>You can <strong>export</strong> everything you have logged from the You tab, as a file you keep.</p>
